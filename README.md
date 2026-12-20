@@ -2,7 +2,7 @@
 
 This tree adds support for the **Ruijie RG-MA3063** (China Mobile custom unit):
 IPQ5018 + QCN6122 WiFi 6, 256MB RAM, 128MB SPI-NAND, external QCA8337 switch
-(3x LAN + 1x WAN). Base: OpenWrt 25.12.5, kernel 6.12.94, `qualcommax/ipq50xx`.
+(3x LAN + 1x WAN). Base: OpenWrt 25.12.6, kernel 6.12.112, `qualcommax/ipq50xx`.
 
 > Prebuilt images: [Releases](https://github.com/REITZG1/openwrt-ruijie-rg-ma3063/releases)
 > (`factory.ubi` = flash via U-Boot serial, `sysupgrade.bin` = upgrade from
