@@ -11,12 +11,13 @@ on:
       - 'target/linux/**'
   # NOTE (fork): push trigger disabled on device branches to save Actions
   # minutes. Kernel is already built by build-ma3063.yml per push.
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
